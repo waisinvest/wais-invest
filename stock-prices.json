@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T03:33:07.490611+00:00",
+  "lastUpdated": "2026-11-30T08:21:55.797977+00:00",
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time; 4 optional quote(s) STALE / DATA GAP",
   "incomeMetricsVersion": "WAIS INCOME v1.1 normalized percentages",
@@ -532,7 +532,7 @@
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
-      "regularClose": 11.435,
+      "regularClose": 11.44,
       "regularCloseDate": "2026-11-27",
       "sma20": 11.5035,
       "sma50": 11.7598,
@@ -1950,7 +1950,7 @@
     },
     "NYYY": {
       "price": 26.7787,
-      "regularClose": 26.7787,
+      "regularClose": 26.780001,
       "regularCloseDate": "2026-11-27",
       "asOf": "2026-11-27T17:45:00+00:00",
       "currency": "USD",

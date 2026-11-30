@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-28T03:33:11.637203+00:00",
+  "lastUpdated": "2026-11-30T08:21:59.596202+00:00",
   "marketDates": {
     "US": "2026-11-27",
-    "HK": "2026-11-27"
+    "HK": "2026-11-30"
   },
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -38,7 +38,7 @@
       "symbol": "^NDX",
       "value": 26726.388672,
       "previousClose": 26046.900391,
-      "regularClose": 26726.388672,
+      "regularClose": 26726.390625,
       "regularCloseDate": "2026-11-27",
       "change": 679.488281,
       "changePercent": 2.6087,
@@ -62,7 +62,7 @@
       "symbol": "^SOX",
       "value": 9186.706055,
       "previousClose": 8774.860352,
-      "regularClose": 9186.706055,
+      "regularClose": 9186.709961,
       "regularCloseDate": "2026-11-27",
       "change": 411.845703,
       "changePercent": 4.6935,
@@ -96,13 +96,13 @@
     },
     "HSI": {
       "symbol": "^HSI",
-      "value": 22694.769531,
-      "previousClose": 22226.880859,
-      "regularClose": 22694.769531,
-      "regularCloseDate": "2026-11-27",
-      "change": 467.888672,
-      "changePercent": 2.1051,
-      "asOf": "2026-11-27T08:05:00+00:00",
+      "value": 22851.130859,
+      "previousClose": 22694.769531,
+      "regularClose": 22851.130859,
+      "regularCloseDate": "2026-11-30",
+      "change": 156.361328,
+      "changePercent": 0.689,
+      "asOf": "2026-11-30T08:05:00+00:00",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time"
     },
