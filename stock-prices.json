@@ -116,7 +116,7 @@
       "routeStockMetricsStatus": "Completed daily activity metrics for Route Intelligence; stock READY remains independent."
     },
     "COHR": {
-      "price": 236.06,
+      "price": 236.03,
       "currency": "USD",
       "asOf": "2026-12-05T00:59:26+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -127,8 +127,8 @@
       "sma20": 310.5555,
       "sma50": 314.4398,
       "previousClose": 270.040009,
-      "change": -33.980009,
-      "changePercent": -12.5833,
+      "change": -34.010009,
+      "changePercent": -12.5944,
       "priceReturnPeriodPct": -8.9927,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 7410015,
@@ -3548,13 +3548,13 @@
       "AMBQ",
       "ALMU",
       "ZYME",
+      "NVDA",
+      "MU",
+      "DELL",
       "TSM",
       "AVGO",
       "LITE",
       "RKLB",
-      "NVDA",
-      "MU",
-      "DELL",
       "MP",
       "UUUU",
       "USAR",
@@ -3581,7 +3581,7 @@
     "missing": [],
     "refreshFailures": [],
     "status": "PASS",
-    "asOf": "2026-12-04T23:31:39.346309+00:00"
+    "asOf": "2026-12-05T04:44:09.653185+00:00"
   },
   "optionalQuoteFailures": [
     "TSEU: TSEU: no usable quote points",
