@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T23:16:25.137572+00:00",
+  "lastUpdated": "2026-12-05T04:25:52.554680+00:00",
   "marketDates": {
     "US": "2026-12-04",
-    "HK": "2026-12-03"
+    "HK": "2026-12-04"
   },
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -48,11 +48,11 @@
     },
     "DOW": {
       "symbol": "^DJI",
-      "value": 50760.789062,
+      "value": 50760.800781,
       "previousClose": 51156.871094,
-      "regularClose": 50760.789062,
+      "regularClose": 50760.800781,
       "regularCloseDate": "2026-12-04",
-      "change": -396.082031,
+      "change": -396.070312,
       "changePercent": -0.7742,
       "asOf": "2026-12-04T21:00:00+00:00",
       "source": "Yahoo Finance public chart",
@@ -96,13 +96,13 @@
     },
     "HSI": {
       "symbol": "^HSI",
-      "value": 22272.519531,
+      "value": 22272.5,
       "previousClose": 22536.619141,
-      "regularClose": 22536.619141,
-      "regularCloseDate": "2026-12-03",
-      "change": -264.099609,
-      "changePercent": -1.1719,
-      "asOf": "2026-12-04T08:05:00+00:00",
+      "regularClose": 22272.519531,
+      "regularCloseDate": "2026-12-04",
+      "change": -264.119141,
+      "changePercent": -1.172,
+      "asOf": "2026-12-04T08:10:00+00:00",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time"
     },
