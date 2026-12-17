@@ -3524,6 +3524,9 @@
     "version": "2026-09-10-v6-hidden-gems-reconciliation",
     "authority": "WAIS System → WAIS INVEST display",
     "required": [
+      "NVDA",
+      "MU",
+      "DELL",
       "TSM",
       "AVGO",
       "LITE",
@@ -3553,9 +3556,6 @@
       "AMBQ",
       "ALMU",
       "ZYME",
-      "NVDA",
-      "MU",
-      "DELL",
       "MP",
       "UUUU",
       "USAR",
@@ -3582,7 +3582,7 @@
     "missing": [],
     "refreshFailures": [],
     "status": "PASS",
-    "asOf": "2026-12-16T23:15:10.064559+00:00"
+    "asOf": "2026-12-17T03:32:57.352239+00:00"
   },
   "optionalQuoteFailures": [
     "TMYY: TMYY: fewer than two verified completed daily closes",
