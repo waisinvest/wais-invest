@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T23:03:34.954662+00:00",
+  "lastUpdated": "2026-12-17T03:16:15.289224+00:00",
   "marketDates": {
     "US": "2026-12-16",
-    "HK": "2026-12-15"
+    "HK": "2026-12-16"
   },
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -96,13 +96,13 @@
     },
     "HSI": {
       "symbol": "^HSI",
-      "value": 21956.810547,
-      "previousClose": 22126.359375,
-      "regularClose": 22126.359375,
-      "regularCloseDate": "2026-12-15",
-      "change": -169.548828,
-      "changePercent": -0.7663,
-      "asOf": "2026-12-16T08:05:00+00:00",
+      "value": 21890.050781,
+      "previousClose": 21956.810547,
+      "regularClose": 21956.810547,
+      "regularCloseDate": "2026-12-16",
+      "change": -66.759766,
+      "changePercent": -0.3041,
+      "asOf": "2026-12-17T03:01:12+00:00",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time"
     },
