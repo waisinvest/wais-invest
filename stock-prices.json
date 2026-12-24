@@ -28,7 +28,7 @@
       "routeStockMetricsStatus": "Completed daily activity metrics for Route Intelligence; stock READY remains independent."
     },
     "TSM": {
-      "price": 347.1192,
+      "price": 347.1,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -39,8 +39,8 @@
       "sma20": 419.477,
       "sma50": 421.423,
       "previousClose": 349.850006,
-      "change": -2.730806,
-      "changePercent": -0.7806,
+      "change": -2.750006,
+      "changePercent": -0.7861,
       "priceReturnPeriodPct": 12.1617,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 9545050,
@@ -50,7 +50,7 @@
       "routeStockMetricsStatus": "Completed daily activity metrics for Route Intelligence; stock READY remains independent."
     },
     "AVGO": {
-      "price": 396.445,
+      "price": 396.79,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -61,8 +61,8 @@
       "sma20": 387.539,
       "sma50": 384.8382,
       "previousClose": 399.649994,
-      "change": -3.204994,
-      "changePercent": -0.802,
+      "change": -2.859994,
+      "changePercent": -0.7156,
       "priceReturnPeriodPct": 15.9526,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 19128970,
@@ -72,7 +72,7 @@
       "routeStockMetricsStatus": "Completed daily activity metrics for Route Intelligence; stock READY remains independent."
     },
     "MRVL": {
-      "price": 159.6841,
+      "price": 159.89,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -83,8 +83,8 @@
       "sma20": 224.649,
       "sma50": 224.6282,
       "previousClose": 164.580002,
-      "change": -4.895902,
-      "changePercent": -2.9748,
+      "change": -4.690002,
+      "changePercent": -2.8497,
       "priceReturnPeriodPct": 160.1904,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 24370590,
@@ -94,7 +94,7 @@
       "routeStockMetricsStatus": "Completed daily activity metrics for Route Intelligence; stock READY remains independent."
     },
     "MU": {
-      "price": 757.42,
+      "price": 757.34,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -105,8 +105,8 @@
       "sma20": 929.374,
       "sma50": 945.9398,
       "previousClose": 771.030029,
-      "change": -13.610029,
-      "changePercent": -1.7652,
+      "change": -13.690029,
+      "changePercent": -1.7756,
       "priceReturnPeriodPct": 126.1953,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 28913350,
@@ -743,9 +743,9 @@
       "changeBaseline": "verified completed daily close"
     },
     "VRT": {
-      "price": 184.236,
+      "price": 184.3,
       "currency": "USD",
-      "asOf": "2026-12-24T21:50:00+00:00",
+      "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -754,8 +754,8 @@
       "sma20": 271.3835,
       "sma50": 287.8004,
       "previousClose": 186.970001,
-      "change": -2.734001,
-      "changePercent": -1.4623,
+      "change": -2.670001,
+      "changePercent": -1.428,
       "priceReturnPeriodPct": -0.6906,
       "changeBaseline": "verified completed daily close"
     },
@@ -1381,9 +1381,9 @@
       "changeBaseline": "verified completed daily close"
     },
     "RKLB": {
-      "price": 56.152,
+      "price": 56.0,
       "currency": "USD",
-      "asOf": "2026-12-24T21:50:00+00:00",
+      "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -1392,8 +1392,8 @@
       "sma20": 73.862,
       "sma50": 76.3164,
       "previousClose": 57.395,
-      "change": -1.243,
-      "changePercent": -2.1657,
+      "change": -1.395,
+      "changePercent": -2.4305,
       "priceReturnPeriodPct": -11.8783,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 17608015,
@@ -3039,7 +3039,7 @@
       "changeBaseline": "verified completed daily close"
     },
     "USAR": {
-      "price": 6.4298,
+      "price": 6.44,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3048,8 +3048,8 @@
       "regularClose": 6.095,
       "regularCloseDate": "2026-12-24",
       "previousClose": 5.82,
-      "change": 0.6098,
-      "changePercent": 10.4777,
+      "change": 0.62,
+      "changePercent": 10.6529,
       "changeBaseline": "verified completed daily close"
     },
     "AVAV": {
@@ -3123,7 +3123,7 @@
       "changeBaseline": "verified completed daily close"
     },
     "MP": {
-      "price": 42.9982,
+      "price": 43.0,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3132,8 +3132,8 @@
       "regularClose": 41.560001,
       "regularCloseDate": "2026-12-24",
       "previousClose": 40.080002,
-      "change": 2.918198,
-      "changePercent": 7.2809,
+      "change": 2.919998,
+      "changePercent": 7.2854,
       "changeBaseline": "verified completed daily close"
     },
     "TTMI": {
@@ -3165,7 +3165,7 @@
       "changeBaseline": "verified completed daily close"
     },
     "UUUU": {
-      "price": 6.9899,
+      "price": 7.0,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3174,8 +3174,8 @@
       "regularClose": 6.75,
       "regularCloseDate": "2026-12-24",
       "previousClose": 6.55,
-      "change": 0.4399,
-      "changePercent": 6.716,
+      "change": 0.45,
+      "changePercent": 6.8702,
       "changeBaseline": "verified completed daily close"
     },
     "LUNR": {
@@ -3291,7 +3291,7 @@
       "changeBaseline": "verified completed daily close"
     },
     "SMR": {
-      "price": 2.98,
+      "price": 2.9999,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3300,12 +3300,12 @@
       "regularClose": 3.03,
       "regularCloseDate": "2026-12-24",
       "previousClose": 2.86,
-      "change": 0.12,
-      "changePercent": 4.1958,
+      "change": 0.1399,
+      "changePercent": 4.8916,
       "changeBaseline": "verified completed daily close"
     },
     "CRDO": {
-      "price": 94.0,
+      "price": 93.8,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3314,8 +3314,8 @@
       "regularClose": 94.150002,
       "regularCloseDate": "2026-12-24",
       "previousClose": 96.989998,
-      "change": -2.989998,
-      "changePercent": -3.0828,
+      "change": -3.189998,
+      "changePercent": -3.289,
       "changeBaseline": "verified completed daily close"
     },
     "SITM": {
@@ -3347,17 +3347,17 @@
       "changeBaseline": "verified completed daily close"
     },
     "CLS": {
-      "price": 227.43,
+      "price": 227.665,
       "currency": "USD",
-      "asOf": "2026-12-24T21:45:00+00:00",
+      "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
       "regularClose": 228.990005,
       "regularCloseDate": "2026-12-24",
       "previousClose": 227.729996,
-      "change": -0.299996,
-      "changePercent": -0.1317,
+      "change": -0.064996,
+      "changePercent": -0.0285,
       "changeBaseline": "verified completed daily close"
     },
     "EROC": {
@@ -3407,7 +3407,7 @@
       "previousClose": 274.380005,
       "change": -8.330005,
       "changePercent": -3.0359,
-      "asOf": "2026-12-24T21:55:00+00:00",
+      "asOf": "2026-12-24T22:00:00+00:00",
       "currency": "USD",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
@@ -3473,7 +3473,7 @@
       "changeBaseline": "verified completed daily close"
     },
     "PANW": {
-      "price": 502.55,
+      "price": 502.5001,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3482,8 +3482,8 @@
       "regularClose": 500.950012,
       "regularCloseDate": "2026-12-24",
       "previousClose": 496.600006,
-      "change": 5.949994,
-      "changePercent": 1.1981,
+      "change": 5.900094,
+      "changePercent": 1.1881,
       "changeBaseline": "verified completed daily close"
     },
     "FRVO": {
@@ -3501,7 +3501,7 @@
       "changeBaseline": "verified completed daily close"
     },
     "HPE": {
-      "price": 50.9011,
+      "price": 50.911,
       "currency": "USD",
       "asOf": "2026-12-24T21:55:00+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
@@ -3510,8 +3510,8 @@
       "regularClose": 50.919998,
       "regularCloseDate": "2026-12-24",
       "previousClose": 49.950001,
-      "change": 0.951099,
-      "changePercent": 1.9041,
+      "change": 0.960999,
+      "changePercent": 1.9239,
       "changeBaseline": "verified completed daily close"
     }
   },
@@ -3524,6 +3524,10 @@
     "version": "2026-09-10-v6-hidden-gems-reconciliation",
     "authority": "WAIS System → WAIS INVEST display",
     "required": [
+      "TSM",
+      "AVGO",
+      "LITE",
+      "RKLB",
       "CIEN",
       "VRT",
       "MRVL",
@@ -3552,10 +3556,6 @@
       "NVDA",
       "MU",
       "DELL",
-      "TSM",
-      "AVGO",
-      "LITE",
-      "RKLB",
       "MP",
       "UUUU",
       "USAR",
@@ -3582,7 +3582,7 @@
     "missing": [],
     "refreshFailures": [],
     "status": "PASS",
-    "asOf": "2026-12-24T17:43:25.613094+00:00"
+    "asOf": "2026-12-24T22:52:27.102374+00:00"
   },
   "optionalQuoteFailures": [
     "TMYY: TMYY: no usable quote points",
