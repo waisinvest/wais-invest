@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T02:36:04.315677+00:00",
+  "lastUpdated": "2026-12-25T09:32:15.769364+00:00",
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time; 4 optional quote(s) STALE / DATA GAP",
   "incomeMetricsVersion": "WAIS INCOME v1.1 normalized percentages",
@@ -439,7 +439,7 @@
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
-      "regularClose": 74.544998,
+      "regularClose": 74.550003,
       "regularCloseDate": "2026-12-24",
       "sma20": 77.3635,
       "sma50": 77.3242,
