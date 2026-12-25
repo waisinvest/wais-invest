@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-24T22:13:33.460418+00:00",
+  "lastUpdated": "2026-12-25T02:36:09.390845+00:00",
   "marketDates": {
     "US": "2026-12-24",
-    "HK": "2026-12-23"
+    "HK": "2026-12-24"
   },
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -74,8 +74,8 @@
       "symbol": "^VIX",
       "value": 14.82,
       "previousClose": 15.68,
-      "regularClose": 15.68,
-      "regularCloseDate": "2026-12-23",
+      "regularClose": 14.82,
+      "regularCloseDate": "2026-12-24",
       "change": -0.860001,
       "changePercent": -5.4847,
       "asOf": "2026-12-24T18:15:00+00:00",
@@ -87,7 +87,7 @@
       "value": 5.03,
       "previousClose": 5.028,
       "regularClose": 5.028,
-      "regularCloseDate": "2026-12-23",
+      "regularCloseDate": "2026-12-24",
       "change": 0.002,
       "changePercent": 0.0398,
       "asOf": "2026-12-24T19:00:00+00:00",
@@ -98,8 +98,8 @@
       "symbol": "^HSI",
       "value": 22697.410156,
       "previousClose": 22593.490234,
-      "regularClose": 22593.490234,
-      "regularCloseDate": "2026-12-23",
+      "regularClose": 22697.410156,
+      "regularCloseDate": "2026-12-24",
       "change": 103.919922,
       "changePercent": 0.46,
       "asOf": "2026-12-24T04:06:00+00:00",
