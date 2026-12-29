@@ -28,9 +28,9 @@
       "routeStockMetricsStatus": "Completed daily activity metrics for Route Intelligence; stock READY remains independent."
     },
     "TSM": {
-      "price": 348.58,
+      "price": 348.51,
       "currency": "USD",
-      "asOf": "2026-12-29T00:54:20+00:00",
+      "asOf": "2026-12-29T00:57:44+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -39,8 +39,8 @@
       "sma20": 419.477,
       "sma50": 421.423,
       "previousClose": 348.109985,
-      "change": 0.470015,
-      "changePercent": 0.135,
+      "change": 0.400015,
+      "changePercent": 0.1149,
       "priceReturnPeriodPct": 12.1617,
       "changeBaseline": "verified completed daily close",
       "avgVolume20d": 9545050,
@@ -743,9 +743,9 @@
       "changeBaseline": "verified completed daily close"
     },
     "VRT": {
-      "price": 187.589,
+      "price": 187.68,
       "currency": "USD",
-      "asOf": "2026-12-29T00:49:51+00:00",
+      "asOf": "2026-12-29T00:57:59+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -754,8 +754,8 @@
       "sma20": 271.3835,
       "sma50": 287.8004,
       "previousClose": 185.550003,
-      "change": 2.038997,
-      "changePercent": 1.0989,
+      "change": 2.129997,
+      "changePercent": 1.1479,
       "priceReturnPeriodPct": -0.6906,
       "changeBaseline": "verified completed daily close"
     },
@@ -3083,7 +3083,7 @@
     "CCJ": {
       "price": 67.434,
       "currency": "USD",
-      "asOf": "2026-12-29T00:56:10+00:00",
+      "asOf": "2026-12-29T00:57:53+00:00",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -3389,11 +3389,11 @@
       "changeBaseline": "verified completed daily close"
     },
     "DELL": {
-      "price": 357.448,
+      "price": 357.45,
       "previousClose": 369.709991,
-      "change": -12.261991,
-      "changePercent": -3.3167,
-      "asOf": "2026-12-29T00:59:22+00:00",
+      "change": -12.259991,
+      "changePercent": -3.3161,
+      "asOf": "2026-12-29T00:59:33+00:00",
       "currency": "USD",
       "session": "LATEST PUBLIC SNAPSHOT",
       "source": "Yahoo Finance public chart",
@@ -3524,9 +3524,10 @@
     "version": "2026-09-10-v6-hidden-gems-reconciliation",
     "authority": "WAIS System → WAIS INVEST display",
     "required": [
-      "NVDA",
-      "MU",
-      "DELL",
+      "TSM",
+      "AVGO",
+      "LITE",
+      "RKLB",
       "CIEN",
       "VRT",
       "MRVL",
@@ -3552,10 +3553,9 @@
       "AMBQ",
       "ALMU",
       "ZYME",
-      "TSM",
-      "AVGO",
-      "LITE",
-      "RKLB",
+      "NVDA",
+      "MU",
+      "DELL",
       "MP",
       "UUUU",
       "USAR",
@@ -3582,7 +3582,7 @@
     "missing": [],
     "refreshFailures": [],
     "status": "PASS",
-    "asOf": "2026-12-28T06:28:02.645612+00:00"
+    "asOf": "2026-12-29T01:16:23.824843+00:00"
   },
   "optionalQuoteFailures": [
     "TMYY: TMYY: no usable quote points",
