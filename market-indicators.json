@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T22:02:56.220233+00:00",
+  "lastUpdated": "2026-12-30T23:39:10.805732+00:00",
   "marketDates": {
     "US": "2026-12-30",
     "HK": "2026-12-29"
@@ -74,8 +74,8 @@
       "symbol": "^VIX",
       "value": 16.82,
       "previousClose": 15.55,
-      "regularClose": 15.55,
-      "regularCloseDate": "2026-12-29",
+      "regularClose": 16.82,
+      "regularCloseDate": "2026-12-30",
       "change": 1.27,
       "changePercent": 8.1672,
       "asOf": "2026-12-30T21:15:00+00:00",
@@ -86,8 +86,8 @@
       "symbol": "^TNX",
       "value": 5.056,
       "previousClose": 5.064,
-      "regularClose": 5.064,
-      "regularCloseDate": "2026-12-29",
+      "regularClose": 5.056,
+      "regularCloseDate": "2026-12-30",
       "change": -0.008,
       "changePercent": -0.158,
       "asOf": "2026-12-30T19:55:00+00:00",
