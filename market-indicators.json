@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-30T03:02:41.556703+00:00",
+  "lastUpdated": "2026-12-30T10:44:48.455865+00:00",
   "marketDates": {
     "US": "2026-12-29",
-    "HK": "2026-12-29"
+    "HK": "2026-12-30"
   },
   "marketStatus": "partial",
   "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time",
@@ -26,7 +26,7 @@
       "symbol": "^IXIC",
       "value": 24936.332031,
       "previousClose": 25090.630859,
-      "regularClose": 24936.332031,
+      "regularClose": 24936.330078,
       "regularCloseDate": "2026-12-29",
       "change": -154.298828,
       "changePercent": -0.615,
@@ -62,7 +62,7 @@
       "symbol": "^SOX",
       "value": 9634.796875,
       "previousClose": 9825.070312,
-      "regularClose": 9634.796875,
+      "regularClose": 9634.799805,
       "regularCloseDate": "2026-12-29",
       "change": -190.273438,
       "changePercent": -1.9366,
@@ -72,13 +72,13 @@
     },
     "VIX": {
       "symbol": "^VIX",
-      "value": 15.55,
-      "previousClose": 15.43,
+      "value": 15.72,
+      "previousClose": 15.55,
       "regularClose": 15.55,
       "regularCloseDate": "2026-12-29",
-      "change": 0.12,
-      "changePercent": 0.7777,
-      "asOf": "2026-12-29T21:15:00+00:00",
+      "change": 0.17,
+      "changePercent": 1.0932,
+      "asOf": "2026-12-30T10:29:46+00:00",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time"
     },
@@ -96,13 +96,13 @@
     },
     "HSI": {
       "symbol": "^HSI",
-      "value": 22696.589844,
+      "value": 22723.810547,
       "previousClose": 22496.089844,
-      "regularClose": 22496.089844,
-      "regularCloseDate": "2026-12-29",
-      "change": 200.5,
-      "changePercent": 0.8913,
-      "asOf": "2026-12-30T02:44:46+00:00",
+      "regularClose": 22723.810547,
+      "regularCloseDate": "2026-12-30",
+      "change": 227.720703,
+      "changePercent": 1.0123,
+      "asOf": "2026-12-30T08:05:00+00:00",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time"
     },
