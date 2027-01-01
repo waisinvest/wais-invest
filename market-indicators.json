@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T17:24:26.006050+00:00",
+  "lastUpdated": "2027-01-01T22:54:45.429784+00:00",
   "marketDates": {
     "US": "2026-12-31",
     "HK": "2026-12-31"
@@ -72,13 +72,13 @@
     },
     "VIX": {
       "symbol": "^VIX",
-      "value": 17.690001,
+      "value": 17.68,
       "previousClose": 16.82,
       "regularClose": 17.690001,
       "regularCloseDate": "2026-12-31",
-      "change": 0.870001,
-      "changePercent": 5.1724,
-      "asOf": "2026-12-31T21:15:00+00:00",
+      "change": 0.860001,
+      "changePercent": 5.113,
+      "asOf": "2026-12-31T21:10:00+00:00",
       "source": "Yahoo Finance public chart",
       "dataStatus": "Latest available public snapshot; may be delayed; NOT exchange real-time"
     },
